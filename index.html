@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>To Do Everyday</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<form class="form" id="taskForm">
+			<div class="form-group">
+				<label for="taskTitle" class="form-label">
+					Apa yang ingin dilakukan hari ini?
+				</label>
+				<input class="form-input form-input--full" type="text" id="taskTitle" name="taskTitle" placeholder="Masukkan kegiatan anda" />
+			</div>
+			<div class="form-group form-group--button-right">
+				<button class="button" type="submit">Simpan</button>
+			</div>
+		</form>
+		<div class="tasks">
+			<h2 class="tasks-title">List Kegiatan</h2>
+			<ul class="tasks-list" id="tasksList"></ul>
+		</div>
+	</div>
+	<script type="text/javascript" src="app.js"></script>
+</body>
+</html>
